@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://welcometojk.work.gd/sitemap.xml
+Sitemap: https://jainilkhatri.vercel.app/sitemap.xml

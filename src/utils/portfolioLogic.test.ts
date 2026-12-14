@@ -65,17 +65,17 @@ test('buildMailtoHref encodes subject and body safely', () => {
 });
 
 test('SEO metadata audit and canonical URL builder pass guidelines', () => {
-  const canonical = buildCanonicalUrl('https://welcometojk.work.gd/', '/');
-  assert.equal(canonical, 'https://welcometojk.work.gd/');
+  const canonical = buildCanonicalUrl('https://jainilkhatri.vercel.app/', '/');
+  assert.equal(canonical, 'https://jainilkhatri.vercel.app/');
 
   const audit = auditSeoMetadata({
-    title: 'Jainil Khatri | IT System & Security Administrator',
+    title: 'Jainil Khatri (jainilkhatri) | IT System & Security Admin',
     description:
-      'Portfolio of Jainil Khatri, IT System & Security Administrator specializing in Windows Server, M365, UTM Firewalls, RMM automation, and cloud infrastructure.',
+      'Official portfolio of Jainil Khatri (jainilkhatri), IT System & Security Administrator specializing in M365, UTM Firewalls, RMM automation, and cloud security.',
     canonical,
-    ogTitle: 'Jainil Khatri | IT System & Security Administrator',
+    ogTitle: 'Jainil Khatri (jainilkhatri) | IT System & Security Admin',
     ogDescription:
-      "Explore Jainil Khatri's interactive 3D IT infrastructure portfolio: hybrid Windows Server, Sophos & WatchGuard UTM firewalls, and Tactical RMM automation.",
+      'Official portfolio of Jainil Khatri (jainilkhatri): interactive 3D IT infrastructure, Microsoft 365, UTM firewalls, RMM automation, and cloud security.',
   });
   assert.equal(audit.passed, true, `SEO issues: ${audit.issues.join('; ')}`);
 });

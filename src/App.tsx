@@ -16,13 +16,13 @@ export default function App() {
     document.documentElement.classList.add('dark');
     document.documentElement.lang = 'en';
 
-    const dynamicCanonical = buildCanonicalUrl(window.location.origin, window.location.pathname);
+    const dynamicCanonical = buildCanonicalUrl('https://jainilkhatri.vercel.app', window.location.pathname);
     const canonicalLink = document.querySelector('link[rel="canonical"]');
-    if (canonicalLink && window.location.hostname !== 'localhost') {
+    if (canonicalLink) {
       canonicalLink.setAttribute('href', dynamicCanonical);
     }
     const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl && window.location.hostname !== 'localhost') {
+    if (ogUrl) {
       ogUrl.setAttribute('content', dynamicCanonical);
     }
   }, []);

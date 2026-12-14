@@ -9,7 +9,7 @@ export const CONTACT_INFO = {
   shortName: 'Jainil Khatri',
   email: 'jainilko1@gmail.com',
   location: 'Ahmedabad, Gujarat, India',
-  domain: 'welcometojk.work.gd',
+  domain: 'jainilkhatri.vercel.app',
   linkedin: 'https://www.linkedin.com/in/jainil-khatri-',
   github: 'https://github.com/tryjk',
 };

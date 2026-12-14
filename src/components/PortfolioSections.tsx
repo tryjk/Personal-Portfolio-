@@ -523,7 +523,7 @@ export function PortfolioSections() {
 
           {/* Quiet Footer Bottom Bar */}
           <div className="mt-14 border-t border-slate-800 pt-6 text-center sm:text-left text-xs text-slate-400">
-            <p>© 2026 Jainil Dipakkumar Khatri · welcometojk.work.gd</p>
+            <p>© 2026 {CONTACT_INFO.fullName} · {CONTACT_INFO.domain}</p>
           </div>
         </div>
       </footer>
