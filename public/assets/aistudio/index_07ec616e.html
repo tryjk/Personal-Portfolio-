@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jainil Khatri | IT Infrastructure & Cybersecurity Portfolio</title>
+    <meta name="description" content="Portfolio of Jainil Dipakkumar Khatri — IT System & Security Administrator specializing in hybrid Windows Server, M365, UTM Firewalls, RMM automation, and cloud infrastructure.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="aurora"></div>
+    <div class="scroll-progress"></div>
+    <div class="cursor-glow"></div>
+    <div id="particles-js"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#intro" class="logo">JAINIL KHATRI</a>
+            <ul class="nav-links">
+                <li><a href="#intro" data-lang="nav_intro">Intro</a></li>
+                <li><a href="#about" data-lang="nav_about">About</a></li>
+                <li><a href="#experience" data-lang="nav_exp">Experience</a></li>
+                <li><a href="#projects" data-lang="nav_projects">Projects</a></li>
+                <li><a href="#beyond" data-lang="nav_beyond">Off-Clock</a></li>
+                <li><a href="#contact" data-lang="nav_contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <a href="assets/docs/Jainil_Khatri_Resume.pdf" target="_blank" rel="noopener" class="nav-resume-btn">
+                    Resume
+                </a>
+                
+                <button id="lang-toggle" class="icon-btn" aria-label="Toggle Language" title="Switch EN / HI">
+                    <span class="lang-text">EN</span>
+                </button>
+                
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme" title="Toggle Dark / Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="intro" class="hero-section">
+        <div class="hero-visual-split">
+            
+            <div class="hero-text-content">
+                <h1 class="hero-title-3d">Jk FOR YOU</h1>
+                <div class="typewriter-container">
+                    <p class="hero-slogan">
+                        <span class="typing-text">Securing Infra. Brewing Coffee</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="avatar-container-right">
+                <svg id="avatar" class="avatar-svg" viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartoon illustration of Jainil at his desk with a headset, laptop and coffee">
+  <defs>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="200" cy="230" r="190" fill="url(#glow)"/>
+  <ellipse cx="200" cy="462" rx="170" ry="12" fill="#000" opacity=".35"/>
+
+  <g class="float-chip c1"><rect x="18" y="70" width="64" height="34" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity=".6"/><text x="50" y="93" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="17" font-weight="700">&lt;/&gt;</text></g>
+  <g class="float-chip c2"><rect x="318" y="110" width="64" height="34" rx="10" fill="#0f172a" stroke="#a855f7" stroke-opacity=".6"/><text x="350" y="133" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="15" font-weight="700">sudo</text></g>
+  <g class="float-chip c3"><rect x="40" y="250" width="58" height="30" rx="10" fill="#0f172a" stroke="#22c55e" stroke-opacity=".6"/><text x="69" y="271" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="14" font-weight="700">99.9%</text></g>
+
+  <g class="bob">
+    <!-- body -->
+    <path d="M92 420 C92 322 138 282 200 280 C262 282 308 322 308 420Z" fill="url(#hood)"/>
+    <path d="M160 282 Q200 330 240 282 L228 276 Q200 300 172 276Z" fill="#075985"/>
+    <path d="M186 300 L184 346 M214 300 L216 346" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round"/>
+    <!-- arms -->
+    <path d="M110 318 Q86 372 150 398" stroke="#0ea5e9" stroke-width="36" stroke-linecap="round" fill="none"/>
+    <path d="M290 318 Q314 372 250 398" stroke="#0ea5e9" stroke-width="36" stroke-linecap="round" fill="none"/>
+    <circle cx="158" cy="398" r="15" fill="#d9a066"/><circle cx="242" cy="398" r="15" fill="#d9a066"/>
+    <!-- neck + head -->
+    <rect x="184" y="238" width="32" height="46" rx="12" fill="#c68a53"/>
+    <g class="head">
+      <circle cx="139" cy="190" r="12" fill="#d9a066"/><circle cx="261" cy="190" r="12" fill="#d9a066"/>
+      <ellipse cx="200" cy="186" rx="63" ry="68" fill="#e0a96d"/>
+      <path d="M140 208 Q150 262 200 262 Q250 262 260 208 Q248 238 200 240 Q152 238 140 208Z" fill="#3b2a1a" opacity=".38"/>
+      <path d="M138 178 C132 112 176 100 202 102 C238 102 272 124 262 178 C252 150 232 140 202 140 C172 140 152 150 138 178Z" fill="#0f172a"/>
+      <path d="M170 120 Q200 96 236 118" stroke="#1e293b" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M160 168 q14 -9 30 -2 M210 166 q16 -7 30 2" stroke="#0f172a" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <g class="eye"><circle cx="177" cy="190" r="10" fill="#fff"/><circle class="pupil" cx="177" cy="190" r="5" fill="#0f172a"/></g>
+      <g class="eye"><circle cx="223" cy="190" r="10" fill="#fff"/><circle class="pupil" cx="223" cy="190" r="5" fill="#0f172a"/></g>
+      <rect x="156" y="172" width="42" height="34" rx="12" fill="#38bdf8" fill-opacity=".1" stroke="#0f172a" stroke-width="4"/>
+      <rect x="202" y="172" width="42" height="34" rx="12" fill="#38bdf8" fill-opacity=".1" stroke="#0f172a" stroke-width="4"/>
+      <path d="M198 188 h4" stroke="#0f172a" stroke-width="4"/>
+      <path d="M196 212 q4 10 10 8" stroke="#a86a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M178 232 Q200 250 224 232" stroke="#7c2d12" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <!-- headset -->
+      <path d="M134 188 C130 96 270 96 266 188" stroke="#1e293b" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <rect x="124" y="172" width="20" height="42" rx="10" fill="#1e293b"/><rect x="128" y="180" width="6" height="26" rx="3" fill="#38bdf8"/>
+      <rect x="256" y="172" width="20" height="42" rx="10" fill="#1e293b"/><rect x="266" y="180" width="6" height="26" rx="3" fill="#38bdf8"/>
+      <path d="M132 212 Q138 252 176 248" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="180" cy="248" r="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- desk -->
+  <rect x="14" y="404" width="372" height="16" rx="8" fill="#475569"/>
+  <rect x="30" y="420" width="340" height="44" rx="6" fill="#1e293b"/>
+  <rect x="30" y="420" width="340" height="4" fill="#0f172a" opacity=".5"/>
+  <!-- laptop (back of lid) -->
+  <rect x="140" y="346" width="120" height="60" rx="8" fill="#cbd5e1"/>
+  <rect x="146" y="352" width="108" height="48" rx="5" fill="#e2e8f0"/>
+  <circle cx="200" cy="376" r="9" fill="#38bdf8" class="logo"/>
+  <!-- mug -->
+  <g><path d="M326 372 q22 4 0 26" stroke="#f8fafc" stroke-width="6" fill="none"/>
+  <rect x="290" y="364" width="40" height="40" rx="8" fill="#f8fafc"/><rect x="290" y="364" width="40" height="10" rx="5" fill="#78350f"/>
+  <path class="steam s1" d="M300 352 q-8 -12 0 -22 q8 -10 0 -20" stroke="#e2e8f0" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path class="steam s2" d="M318 352 q-8 -12 0 -22 q8 -10 0 -20" stroke="#e2e8f0" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <!-- plant -->
+  <g><path d="M70 372 Q54 346 62 322 Q82 342 70 372Z" fill="#22c55e"/><path d="M76 372 Q92 340 112 334 Q106 358 76 372Z" fill="#16a34a"/><path d="M72 372 Q70 338 84 316 Q96 346 72 372Z" fill="#4ade80"/>
+  <path d="M56 372 h38 l-5 32 h-28Z" fill="#ea580c"/></g>
+</svg>
+
+            </div>
+        </div>
+
+        <div class="spotlight-mask"></div>
+        <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title" data-lang="about_title">About Me</h2>
+            <div class="about-content">
+                <p class="main-text" data-lang="about_text">
+                    Hi, I am <b>Jainil</b>.<br><br>
+                    I professionally tell people to restart their machines—except I actually know why it broke in the first place. Armed with an M.Sc. in Cyber Security and too much black coffee, I spend my days babysitting Windows Servers, arguing with Sophos &amp; WatchGuard firewalls, automating patches so I don’t have to click the same button twice, and keeping overseas clients at 99.9% uptime. Off-duty, I’m either perfecting my cooking skill ratio in the kitchen, shouting at cricket umpires, or daily-driving Linux.</p>
+                <div class="skills-cloud">
+                    <span class="skill-tag">Windows Server &amp; ADDS</span>
+                    <span class="skill-tag">Group Policy (GPO)</span>
+                    <span class="skill-tag">Microsoft 365 &amp; Entra ID</span>
+                    <span class="skill-tag">Sophos &amp; WatchGuard UTM</span>
+                    <span class="skill-tag">pfSense &amp; Site-to-Site VPN</span>
+                    <span class="skill-tag">Tactical RMM &amp; Action1</span>
+                    <span class="skill-tag">Cynet &amp; NPAV EDR</span>
+                    <span class="skill-tag">AWS (Lambda, SES, IAM)</span>
+                    <span class="skill-tag">RingCentral &amp; Aircall VoIP</span>
+                    <span class="skill-tag">Splunk &amp; Snort IDS</span>
+                    <span class="skill-tag">Linux (Zorin OS)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title" data-lang="exp_title">Experience</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year">03/2025 - Present</span>
+                        <h3 data-lang="job1_title">IT System / Security Administrator</h3>
+                        <p class="company">TechMonarch Infocom LLP • Ahmedabad</p>
+                    </div>
+                    <div class="card-body">
+                        <p data-lang="job1_desc">
+                            • Administer Windows Server (2012–2019), ADDS, GPO, and Entra ID controls across 40+ integrated enterprise platforms.<br>
+                            • Harden perimeter networks with Sophos, WatchGuard Firebox, and pfSense UTM firewalls, Site-to-Site VPNs, and VLAN segmentation.<br>
+                            • Automate endpoint patching and health reporting via Tactical RMM &amp; Action1, alongside M365 governance, RingCentral/Aircall VoIP, and international L1/L2 SLA support.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year">08/2024 - 02/2025</span>
+                        <h3 data-lang="job2_title">System Administrator Intern</h3>
+                        <p class="company">TechMonarch Infocom LLP • Ahmedabad</p>
+                    </div>
+                    <div class="card-body">
+                        <p data-lang="job2_desc">
+                            • Acted as first point of contact for technical support, tracking tickets and delivering direct client assistance.<br>
+                            • Conducted weekly on-site client visits for hands-on troubleshooting and infrastructure documentation.<br>
+                            • Led IT Asset Management (ITAM), hardware provisioning, and escalated L2 troubleshooting with Senior Engineers.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year">02/2024 - 04/2024</span>
+                        <h3 data-lang="job3_title">Cyber Security Research Intern</h3>
+                        <p class="company">CyberDojo • Gandhinagar</p>
+                    </div>
+                    <div class="card-body">
+                        <p data-lang="job3_desc">
+                            • Monitored system logs and detected malicious traffic patterns using Splunk SIEM and Snort IDS.<br>
+                            • Configured pfSense firewall rules to secure inbound and outbound LAN traffic across client environments.<br>
+                            • Authored analytical security visibility reports and collaborated on threat-hunting workflows.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="section-title" data-lang="proj_title">Projects &amp; Leadership</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year">Cloud &amp; Automation</span>
+                        <h3>AWS Serverless Automated Notification System</h3>
+                        <p class="company">AWS Lambda • EventBridge • SES • IAM</p>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            • Engineered an event-driven automation pipeline using AWS Lambda and EventBridge to fetch daily API data and dispatch scheduled notifications via AWS SES.<br>
+                            • Implemented least-privilege IAM security roles and regional service orchestration.<br>
+                            • <a href="https://github.com/tryjk/Aws-Daily-Quote" target="_blank" rel="noopener" class="inline-link">View on GitHub <i class="fas fa-external-link-alt"></i></a>
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year">Endpoint Security</span>
+                        <h3>Secure Vault — Self-Destructive Encrypted Folder</h3>
+                        <p class="company">Windows Security • Access Control</p>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            • Built "Secure Vault", a self-destructive encrypted folder on Windows 10 featuring a Secure Unlock mechanism.<br>
+                            • Configured automated data-wipe triggers upon repeated wrong password attempts or unauthorized tampering.<br>
+                            • Focused on lightweight, software-based defense-in-depth protection.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year">Campus Leadership</span>
+                        <h3>Vice-President &amp; Event Lead</h3>
+                        <p class="company">Techlavya (Tech Club) &amp; Knight (Management Club)</p>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            • Directed strategic planning, member coordination, and hands-on technical workshops as Vice-President of Techlavya.<br>
+                            • Spearheaded university fest logistics, vendor negotiations, and sponsorship acquisition as Event Lead for Knight.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beyond" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title" data-lang="beyond_title">Beyond The Terminal</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year"><i class="fas fa-utensils"></i> Kitchen &amp; Fuel</span>
+                        <h3>Enthusiastic Home Cook</h3>
+                        <p class="company">Clean Prep • Black Coffee &amp; Cold Brew</p>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            •Treating the kitchen like a production lab—experimenting with bold flavors, clean vegetarian cooking, and zero takeout dependency<br>
+                            • Starts every morning at 6:30 AM with home resistance training and a cup of black coffee or cold brew before the ticket queue opens.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year"><i class="fas fa-baseball-ball"></i> Pitch &amp; Banter</span>
+                        <h3>Passionate About Cricket</h3>
+                        <p class="company">IPL • International Cricket • Box Cricket</p>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            • Deep into IPL and international cricket—backing the teams that deliver under pressure, admiring top-tier match-winners, and never missing a close finish.<br>
+                            • Regular on the box cricket turf and pickleball/badminton courts, plus a big fan of sharp cricket satire and memes.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <span class="year"><i class="fas fa-terminal"></i> Daily Driver</span>
+                        <h3>Open-Source &amp; Dawn Rides</h3>
+                        <p class="company">Zorin OS • Solo Rides</p>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            • Daily-driving Linux (Zorin OS) on my personal setup, automating repetitive admin workflows and keeping systems lightweight.<br>
+                            • Unwinding with early-morning solo rides and acoustic Bollywood playlists after resolving high-pressure L2 escalations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <h2 data-lang="footer_title">Let's Connect</h2>
+            <p data-lang="footer_text">
+                Open to L2 Infrastructure / Security Team Lead roles and remote RMM, M365, and Firewall operations consulting.
+            </p>
+            <div class="contact-links">
+                <a href="assets/docs/Jainil_Khatri_Resume.pdf" target="_blank" rel="noopener" style="border-color: var(--accent-color); color: var(--accent-color);">
+                    <i class="fas fa-file-pdf"></i> Resume
+                </a>
+
+                <a href="mailto:jainilko1@gmail.com">
+                    <i class="fas fa-envelope"></i> jainilko1@gmail.com
+                </a>
+                
+                <a href="https://www.linkedin.com/in/jainil-khatri-" target="_blank" rel="noopener">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+
+                <a href="https://github.com/tryjk" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i> GitHub
+                </a> 
+            </div>
+            <p class="copyright" data-lang="footer_copyright">© 2026 Jainil Dipakkumar Khatri • welcometojk.work.gd</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

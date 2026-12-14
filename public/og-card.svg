@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090D16"/>
+  <rect x="44" y="44" width="1112" height="542" rx="24" fill="#111827" stroke="#1E293B" stroke-width="2"/>
+  <g opacity="0.18" stroke="#38BDF8" stroke-width="1">
+    <line x1="720" y1="80" x2="720" y2="550"/>
+    <line x1="820" y1="80" x2="820" y2="550"/>
+    <line x1="920" y1="80" x2="920" y2="550"/>
+    <line x1="1020" y1="80" x2="1020" y2="550"/>
+    <line x1="680" y1="180" x2="1120" y2="180"/>
+    <line x1="680" y1="280" x2="1120" y2="280"/>
+    <line x1="680" y1="380" x2="1120" y2="380"/>
+    <line x1="680" y1="480" x2="1120" y2="480"/>
+  </g>
+  <!-- Stylized Isometric Server Stack -->
+  <g transform="translate(810, 155)">
+    <polygon points="120,0 240,68 120,136 0,68" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+    <polygon points="0,68 120,136 120,186 0,118" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="240,68 120,136 120,186 240,118" fill="#162133" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="0,138 120,206 120,256 0,188" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="240,138 120,206 120,256 240,188" fill="#162133" stroke="#38BDF8" stroke-width="1.5"/>
+    <polygon points="0,208 120,276 120,326 0,258" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="240,208 120,276 120,326 240,258" fill="#162133" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="145" cy="144" r="5" fill="#38BDF8"/>
+    <circle cx="165" cy="133" r="5" fill="#22C55E"/>
+    <circle cx="145" cy="214" r="5" fill="#38BDF8"/>
+    <circle cx="165" cy="203" r="5" fill="#38BDF8"/>
+  </g>
+  <text x="96" y="165" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2">AHMEDABAD, INDIA · 99.9% UPTIME SLA</text>
+  <text x="96" y="255" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800">Jainil Khatri</text>
+  <text x="96" y="325" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="500">IT System &amp; Security Administrator</text>
+  <text x="96" y="405" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="23">Windows Server · M365 &amp; Entra ID · Sophos &amp; WatchGuard UTM</text>
+  <text x="96" y="445" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="23">Tactical RMM · Action1 Automation · AWS Serverless Security</text>
+  <text x="96" y="535" fill="#38BDF8" font-family="monospace" font-size="22">welcometojk.work.gd</text>
+</svg>
