@@ -75,7 +75,11 @@ export default function App() {
                   id="hero-heading"
                   className="mt-3 font-display text-4xl sm:text-[2.75rem] font-extrabold leading-[1.08] tracking-tight text-white text-balance"
                 >
-                  Securing Infrastructure. Brewing Black Coffee.
+                  Securing Infrastructure.{' '}
+                  <br />
+                  Brewing{' '}
+                  <br />
+                  Coffee.
                 </h1>
 
                 <p className="mt-5 text-base leading-relaxed text-slate-300">
